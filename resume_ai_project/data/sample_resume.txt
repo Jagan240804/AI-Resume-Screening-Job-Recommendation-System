@@ -1,0 +1,14 @@
+Ravi Kumar | ravi.kumar@example.com | 9876543210
+B.Tech in Computer Science
+
+Summary: Python developer with experience in NLP and machine learning.
+
+Skills: Python, PyTorch, NLP, scikit-learn, pandas, SQL, Git, Docker, FastAPI, REST APIs
+
+Experience:
+- ML Engineer: built text classification models with PyTorch, deployed with FastAPI and Docker.
+- Wrote SQL queries for data analysis and reporting.
+
+Work History:
+Machine Learning Engineer at NeuroTech, Jan 2022 - Present
+Data Analyst Intern with InsightCo, Jun 2021 - Dec 2021

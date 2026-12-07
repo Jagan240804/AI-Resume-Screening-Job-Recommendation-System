@@ -1,0 +1,11 @@
+id,title,company,location,min_exp,required_skills,description
+1,Machine Learning Engineer,NeuroTech,Hyderabad,2,"python,machine learning,pytorch,nlp,git","Build and deploy NLP and deep learning models, work with PyTorch and REST services."
+2,Data Analyst,InsightCo,Bengaluru,1,"sql,excel,tableau,data analysis,statistics","Analyze business data, build dashboards, and present insights to stakeholders."
+3,Frontend Developer,PixelWorks,Remote,1,"javascript,react,html,css,git","Build responsive web interfaces with React and modern JavaScript."
+4,Backend Developer,CloudNest,Pune,2,"python,rest api,sql,docker,git","Design REST APIs with FastAPI or Flask, backed by PostgreSQL, deployed in Docker."
+5,Full Stack Developer,StackLabs,Chennai,2,"javascript,react,python,sql,rest api","Work across React frontends and Python backends; own features end to end."
+6,DevOps Engineer,InfraOne,Bengaluru,3,"docker,kubernetes,aws,linux,ci/cd","Manage CI/CD pipelines, Kubernetes clusters, and AWS infrastructure."
+7,Data Scientist,DataForge,Hyderabad,3,"python,pandas,scikit-learn,statistics,machine learning","Develop predictive models, run experiments, and communicate results."
+8,Java Developer,EnterpriseSoft,Mumbai,2,"java,sql,rest api,git","Develop enterprise services in Java with SQL databases and REST APIs."
+9,BI Developer,MetricsHub,Remote,2,"power bi,sql,excel,data analysis","Create Power BI reports and SQL data models for business teams."
+10,Junior Python Developer,CodeSprout,Guntur,0,"python,git,sql","Entry-level role writing Python scripts, tests, and small web services."

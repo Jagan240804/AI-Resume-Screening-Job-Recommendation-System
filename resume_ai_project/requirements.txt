@@ -1,0 +1,9 @@
+streamlit>=1.30
+pandas
+scikit-learn
+pdfplumber
+python-docx
+# Optional, better semantic matching (auto-detected):
+# sentence-transformers
+# Optional NER (names/organisations); then run: python -m spacy download en_core_web_sm
+# spacy
